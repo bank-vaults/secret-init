@@ -161,7 +161,7 @@ bin/bats:
 	@mkdir -p tmpbats
 	git clone --branch v${BATS_VERSION} --depth 1 https://github.com/bats-core/bats-core.git tmpbats
 	bash tmpbats/install.sh bin/bats-core
-	@ln -sF ${PWD}/bin/bats-core/bin/bats ${PWD}/bin
+	@ln -sf ${PWD}/bin/bats-core/bin/bats ${PWD}/bin
 	@rm -rf tmpbats
 	git clone https://github.com/bats-core/bats-support.git bin/bats-core/libexec/bats-core/lib/bats-support
 	git clone https://github.com/bats-core/bats-assert.git bin/bats-core/libexec/bats-core/lib/bats-assert
